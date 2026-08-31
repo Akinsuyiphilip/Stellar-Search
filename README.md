@@ -13,6 +13,13 @@ StellarSearch is a pay-per-query web search API for autonomous AI agents. Every 
 
 ---
 
+
+
+
+
+
+
+
 ## Real stack (no mocks)
 
 | Layer | Real package / service |
